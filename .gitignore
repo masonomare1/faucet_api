@@ -29,8 +29,6 @@ media/
 staticfiles/
 
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # Virtual Environment
@@ -43,7 +41,6 @@ env/
 .venv.bak/
 
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -117,3 +114,4 @@ yarn-error.log*
 node_modules/
 .pytest_cache/
 .mypy_cache/
+config.bat
